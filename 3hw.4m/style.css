@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  margin: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+.tab {
+  padding: 10px 15px;
+  border-radius: 8px;
+  background-color: #eee;
+  cursor: pointer;
+  text-align: center;
+}
+.tab.active {
+  background-color: #0099ff;
+  color: #fff;
+}
+.tab span {
+  display: block;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+
+.table-wrapper {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead {
+  background-color: #f0f0f0;
+}
+th {
+  padding: 12px;
+  font-weight: normal;
+  text-align: left;
+  font-size: 14px;
+}
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+.currency {
+  display: flex;
+  align-items: center;
+}
+.currency img {
+  width: 24px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+
+.change {
+  font-weight: bold;
+}
+.up {
+  color: green;
+}
+.down {
+  color: red;
+}
+
+
+.footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #555;
+}
